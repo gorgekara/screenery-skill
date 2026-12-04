@@ -1,6 +1,6 @@
 # Screenery Skill & CLI
 
-Agent skill and zero-dependency CLI for [Screenery](https://screeneryui.com): 1,013 finished UI templates across 30 categories in 1,013 distinct visual worlds, written in plain HTML, CSS and JavaScript with zero build step.
+Agent skill and zero-dependency CLI for [Screenery](https://screeneryui.com): 1,193 finished UI templates across 30 categories in 1,193 distinct visual worlds, written in plain HTML, CSS and JavaScript with zero build step.
 
 ## Install the agent skill
 
