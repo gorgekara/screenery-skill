@@ -12,13 +12,19 @@ Works with Claude Code, Codex, Cursor, Antigravity, OpenCode and Gemini CLI.
 
 ## Use the CLI
 
-Run directly from GitHub with no install (Node 18+):
+Run directly with no install (Node 18+):
 
 ```bash
-npx github:gorgekara/screenery-skill categories
-npx github:gorgekara/screenery-skill search "minimal dashboard"
-npx github:gorgekara/screenery-skill search --kind=saas --tone=dark --limit=10
-npx github:gorgekara/screenery-skill info meridian
+npx screenery-ui categories
+npx screenery-ui search "minimal dashboard"
+npx screenery-ui search --kind=saas --tone=dark --limit=10
+npx screenery-ui info meridian
+npx screenery-ui add meridian ./my-landing-page
+```
+
+Or run straight from GitHub:
+
+```bash
 npx github:gorgekara/screenery-skill add meridian ./my-landing-page
 ```
 
@@ -26,10 +32,9 @@ npx github:gorgekara/screenery-skill add meridian ./my-landing-page
 
 ## Remote MCP server
 
-Connect any MCP-compatible coding agent directly to `https://screeneryui.com/mcp` (Streamable HTTP) for live discovery, source fetching and submissions:
+Connect any MCP-compatible coding agent directly to `https://screeneryui.com/mcp` (Streamable HTTP) for live discovery and source fetching:
 
 - `list_categories`, `search_templates`, `get_template`
-- `get_submission_guidelines`, `validate_template`, `submit_template`, `check_submission_status`
 
 ## What the skill does
 

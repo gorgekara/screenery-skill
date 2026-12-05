@@ -1,6 +1,6 @@
 {
-  "name": "screenery",
-  "version": "1.0.0",
+  "name": "screenery-ui",
+  "version": "1.1.0",
   "description": "Zero-dependency CLI and agent skill to search, inspect and copy finished HTML, CSS and JavaScript UI templates from Screenery (screeneryui.com).",
   "type": "module",
   "bin": {
