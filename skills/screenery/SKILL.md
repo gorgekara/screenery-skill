@@ -1,28 +1,50 @@
 ---
 name: screenery
-description: "Use when the user asks for a website, landing page, dashboard or app screen and wants it to look designed rather than generated: for a business of any kind (bakery, dentist, plumber, law firm, cinema, shop, studio, SaaS product) or a screen such as a dashboard, pricing page, article, portfolio or 404. Picks a finished Screenery template (plain HTML, CSS and JavaScript, no build step), copies it, replaces the content while keeping the design, and checks the result at 1440, 768 and 390 pixels wide."
+description: "Find and adapt Screenery website templates, dashboards, app screens, UI components, animations, page sections, SVG graphics and backgrounds. Use for new pages or for adding a specific interaction or visual to an existing project. Retrieves plain HTML, CSS and JavaScript through MCP, the CLI or the public library."
 ---
 
 # Screenery
 
-Screenery is a library of finished website and app-screen templates. Each is one folder of plain HTML, CSS and JavaScript in its own visual world, with its own themed components (dropdown, notice, confirmation dialog) and one signature interaction. Your job with this skill is to start from the right template and adapt it without flattening it.
+Choose the smallest example that fits the request. For a control, effect, section or illustration, start with the element workflow. For a full website, dashboard or app screen, use the template workflow. Reuse a local copy when available.
 
-You copy files. There is nothing to import and no component library to learn.
+## Add an element
 
-## 1. Find the templates
+1. Search [elements.md](elements.md) by name or group, or query the live library. The collections are `components`, `animations`, `sections`, `graphics` and `backgrounds`. Use the live index when a recent addition is missing from the bundled list.
+2. Inspect a match and retrieve its source through one of the options below. Include the collection in CLI commands for shared slugs such as `accordion` and `typewriter`. An unqualified `info` or `add` prefers a full template.
+3. Keep the scoped styles, outer sizing wrapper and markup together. Keep any script immediately after the wrapper because it locates its example through `document.currentScript`. For frameworks, move setup into a mount hook with a component ref, clean up timers and listeners on unmount, and preserve keyboard and reduced-motion behavior.
+4. Adapt content and colours to the surrounding UI. Connect sample data and actions to the project where appropriate. Test the interaction at desktop and phone widths, including keyboard navigation. Report any demo-only behavior that remains.
 
-The catalogue is `catalogue.md`, next to this file: every template with its slug, the kind of business or screen it suits, its visual world and its preview parameters. Read it first.
+### MCP
 
-The templates are hosted publicly at `https://screeneryui.com`:
+Connect to `https://screeneryui.com/mcp`. Call `search_elements` with `{"kind":"components","q":"sample tray"}`, then `get_element` with `{"slug":"sample-tray"}`. Read `source` for the snippet and `url` for the live preview. Search accepts `limit` and `offset`.
+
+### CLI
+
+```bash
+npx github:gorgekara/screenery-skill search "sample tray" --kind=components
+npx github:gorgekara/screenery-skill info sample-tray
+npx github:gorgekara/screenery-skill add sample-tray --kind=components --stdout
+```
+
+Use `--stdout` to inspect or embed the raw snippet. To save files, replace `--stdout` with an unused destination directory. Open `index.html` for a standalone preview and integrate `snippet.html` into the project. For graphics, use the exported `<slug>.svg` when only the image is needed.
+
+### Direct download
+
+Without MCP or the CLI, search `https://screeneryui.com/assets/elements/index.json`. Fetch `https://screeneryui.com/assets/elements/<kind>.json` and read the value keyed by the exact slug. The live preview page includes gallery navigation, so extract the snippet from the JSON.
+
+## 1. Find a full template
+
+Search [catalogue.md](catalogue.md) for relevant businesses, screens or preview parameters. For up-to-date choices use `search_templates` and `get_template`.
 
 | What | Where |
 | --- | --- |
+| Remote MCP server (Streamable HTTP) | `https://screeneryui.com/mcp` (`list_categories`, `search_templates`, `get_template`, `get_random_template`) |
+| Search & discovery REST API | `https://screeneryui.com/api/templates?q=...&kind=...&tone=...`, `/api/categories`, `/api/random` |
+| Zero-dependency CLI | `npx github:gorgekara/screenery-skill add <slug> [dir]` |
 | Complete template archive (badge already removed) | `https://screeneryui.com/dl/<slug>.zip` |
 | One file | `https://screeneryui.com/templates/<slug>/index.html` (also `style.css`, `script.js`, `meta.json`) |
 | The catalogue as JSON | `https://screeneryui.com/registry.json` |
-| Full text index | `https://screeneryui.com/llms-full.txt` |
-
-If the project you are working in already contains a `templates/<slug>/` folder from Screenery, use the local copy.
+| Compact / full text index | `https://screeneryui.com/llms.txt` and `https://screeneryui.com/llms-full.txt` |
 
 ## 2. Pick one
 
@@ -78,7 +100,7 @@ Do not:
 
 ### Frameworks
 
-The markup and CSS port directly: move the contents of `<body>` into a component, keep class names, import `style.css` once and globally. `script.js` is written against the DOM. For a page-level screen, wrap it in a function and call it once after mount. For a screen that shares state with an app, move its state object into the framework's state and turn each render function into a component. `perihelion`, `solstice` and `halo` import Three.js 0.170.0 through an import map; in a bundler install `three@0.170.0` instead.
+The markup and CSS port directly: move the contents of `<body>` into a component, keep class names, import `style.css` once and globally. `script.js` is written against the DOM. For a page-level screen, wrap it in a function and call it once after mount. For a screen that shares state with an app, move its state object into the framework's state and turn each render function into a component. Templates that use Three.js (pinned `three@0.170.0`) or GSAP load them from a CDN with an import map or script tag; in a bundler install the matching package instead.
 
 ### Preview states
 

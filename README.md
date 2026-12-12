@@ -1,6 +1,6 @@
 # Screenery Skill & CLI
 
-Agent skill and zero-dependency CLI for [Screenery](https://screeneryui.com): 1,193 finished UI templates across 30 categories in 1,193 distinct visual worlds, written in plain HTML, CSS and JavaScript with zero build step.
+Find and copy [Screenery](https://screeneryui.com) templates, components, animations, website sections, SVG graphics and backgrounds. The CLI runs on Node 18+ without third-party dependencies. Examples use plain HTML, CSS and JavaScript.
 
 ## Install the agent skill
 
@@ -8,49 +8,63 @@ Agent skill and zero-dependency CLI for [Screenery](https://screeneryui.com): 1,
 npx skills add gorgekara/screenery-skill
 ```
 
-Works with Claude Code, Codex, Cursor, Antigravity, OpenCode and Gemini CLI.
+The skill includes a [template catalogue](skills/screenery/catalogue.md) and an [element index](skills/screenery/elements.md) for offline discovery. Agents can use the live MCP server or CLI to retrieve source code and adapt it to your project.
 
 ## Use the CLI
 
-Run directly with no install (Node 18+):
+Run directly from GitHub. Search by keyword across the whole library, or use a collection ID to narrow the results.
 
 ```bash
-npx screenery-ui categories
-npx screenery-ui search "minimal dashboard"
-npx screenery-ui search --kind=saas --tone=dark --limit=10
-npx screenery-ui info meridian
-npx screenery-ui add meridian ./my-landing-page
+npx github:gorgekara/screenery-skill categories
+npx github:gorgekara/screenery-skill search "sample tray" --kind=components
+npx github:gorgekara/screenery-skill search scroll --kind=animations
+npx github:gorgekara/screenery-skill info sample-tray
+npx github:gorgekara/screenery-skill add sample-tray
 ```
 
-Or run straight from GitHub:
+Open `sample-tray/index.html` to try the component. Paste `sample-tray/snippet.html` into a page, keeping the script immediately after the markup. Graphics also include a standalone `<slug>.svg`. The optional second argument to `add` sets the destination folder. Use a fresh folder for each element to avoid filename conflicts.
+
+| Goal | Option |
+| --- | --- |
+| Find any reusable element | `--kind=elements` |
+| Search one collection | `--kind=components`, `animations`, `sections`, `graphics` or `backgrounds` |
+| Find a complete template | `--kind=templates` or a category such as `--kind=saas` |
+| Filter templates by tone | `--tone=light`, `--tone=dark` or `--tone=vibrant` |
+| Limit search output | `--limit=10` |
+
+For names such as `accordion` and `typewriter`, `info` and `add` default to the template. Pass the element collection to select its namesake. Use `--stdout` for a raw element snippet without writing any files.
 
 ```bash
+npx github:gorgekara/screenery-skill info accordion --kind=components
+npx github:gorgekara/screenery-skill add accordion --kind=components --stdout
+npx github:gorgekara/screenery-skill add pizza-party ./menu --kind=sections
+npx github:gorgekara/screenery-skill add optic-orbit-svg --kind=graphics
+```
+
+### Full templates
+
+```bash
+npx github:gorgekara/screenery-skill search --kind=saas --tone=dark --limit=10
+npx github:gorgekara/screenery-skill info meridian
 npx github:gorgekara/screenery-skill add meridian ./my-landing-page
 ```
 
-`add <slug> [dir]` fetches `index.html`, `style.css`, `script.js` and all local WebP assets, and automatically removes the demo `shared/badge.js` script tag.
+A template includes `index.html`, `style.css`, `script.js` and its local assets. The CLI removes the gallery badge. Set `SCREENERY_URL` to use a local Screenery mirror for discovery.
 
 ## Remote MCP server
 
-Connect any MCP-compatible coding agent directly to `https://screeneryui.com/mcp` (Streamable HTTP) for live discovery and source fetching:
+Connect an MCP client to `https://screeneryui.com/mcp` over Streamable HTTP.
 
-- `list_categories`, `search_templates`, `get_template`
-
-## What the skill does
-
-1. Picks the right visual world for the user's product or screen (via `/mcp`, `llms.txt`, or `skills/screenery/catalogue.md`).
-2. Downloads the complete badge-free template archive from `https://screeneryui.com/dl/<slug>.zip` (or fetches individual files from `https://screeneryui.com/templates/<slug>/`).
-3. Adapts copy, tokens, and photos while keeping the layout, typography, interactive states, and accessibility intact.
-4. Verifies the result at 1440, 768, and 390 pixels wide.
+- For elements, call `search_elements` with `{"kind":"components","q":"sample tray"}`, then `get_element` with `{"slug":"sample-tray"}`. The response includes `url` and `source`.
+- For complete pages, use `list_categories`, `search_templates`, `get_template` or `get_random_template`.
 
 ## Links
 
-- Gallery: https://screeneryui.com
-- Docs: https://screeneryui.com/docs
-- Landing page playbook: https://screeneryui.com/landing-page-playbook
-- Compact agent index: https://screeneryui.com/llms.txt
-- Catalogue JSON: https://screeneryui.com/registry.json
-- Search API: https://screeneryui.com/api/templates?q=swiss
+- [Library](https://screeneryui.com/elements/)
+- [Documentation](https://screeneryui.com/docs#cli)
+- [Agent index](https://screeneryui.com/llms.txt)
+- [Template registry](https://screeneryui.com/registry.json)
+- [Element index](https://screeneryui.com/assets/elements/index.json)
 
 ## Licence
 

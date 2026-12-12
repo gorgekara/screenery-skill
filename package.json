@@ -1,7 +1,7 @@
 {
   "name": "screenery-ui",
-  "version": "1.1.0",
-  "description": "Zero-dependency CLI and agent skill to search, inspect and copy finished HTML, CSS and JavaScript UI templates from Screenery (screeneryui.com).",
+  "version": "1.2.0",
+  "description": "Find, preview and copy Screenery UI templates, animations, components, website sections, SVG graphics and backgrounds with the CLI or agent skill.",
   "type": "module",
   "bin": {
     "screenery": "./bin/screenery.mjs"
@@ -25,12 +25,18 @@
     "dashboard",
     "screenery",
     "mcp",
-    "agent-skill"
+    "agent-skill",
+    "components",
+    "animations",
+    "svg"
   ],
   "license": "MIT",
   "homepage": "https://screeneryui.com/",
   "repository": {
     "type": "git",
     "url": "https://github.com/gorgekara/screenery-skill.git"
+  },
+  "scripts": {
+    "test": "node --test"
   }
 }
