@@ -213,6 +213,29 @@ Search by name or group. Use the collection heading as the CLI --kind value or M
 - `candle-flicker` Candle flicker
 - `water-drop` Water droplet
 
+### Professional
+
+- `ledger-reveal` Annual report title reveal
+- `market-trace` Financial chart line reveal
+- `precision-dial` Precision gauge sweep
+- `editorial-curtain` Editorial image curtain
+- `file-approval` Approval check animation
+- `monogram-assembly` Architectural logo assembly
+- `report-roll` Rolling revenue metric
+- `document-stack` Document stacking animation
+- `service-loader` Segmented service loader
+- `routing-pulse` Workflow routing animation
+- `underline-index` Animated navigation underline
+- `split-masthead` Editorial masthead split
+- `inspection-scan` Drawing review scanner
+- `allocation-wheel` Allocation ring animation
+- `image-caption` Portrait byline animation
+- `signal-columns` Equalised column chart
+- `drafting-orbit` Orbital brand motion
+- `locator-path` Route drawing animation
+- `export-progress` File export progress animation
+- `folio-divider` Ornamental divider animation
+
 ## components
 
 ### Buttons
@@ -480,6 +503,29 @@ Search by name or group. Use the collection heading as the CLI --kind value or M
 - `quoted-reply` Quoted reply preview
 - `audience-select` Recipient group picker
 - `mail-initials` Sender initials preview
+
+### Professional
+
+- `project-switcher` Searchable project switcher
+- `case-owner` Support ticket assignee
+- `meeting-counter` Recurring meeting budget
+- `contact-exchange` Downloadable business card
+- `locale-card` Localised number preview
+- `proof-status` Proof review stamp
+- `word-budget` Abstract word counter
+- `export-settings` Table export control
+- `team-coverage` Staff coverage planner
+- `retainer-usage` Retainer hours tracker
+- `approval-queue` Expense approval control
+- `cost-split` Cost allocation slider
+- `invoice-order` Sortable invoice table
+- `review-redline` Document revision switch
+- `access-level` Workspace role picker
+- `report-columns` Report column chooser
+- `filing-checklist` Submission checklist
+- `quarter-stepper` Quarterly metric stepper
+- `line-item-editor` Invoice line item editor
+- `meeting-offset` Time zone meeting planner
 
 ## sections
 
@@ -912,6 +958,89 @@ Search by name or group. Use the collection heading as the CLI --kind value or M
 - `release-journal` Release notes timeline
 - `quarter-capacity` Roadmap capacity planner
 
+### Professional
+
+- `observatory-hero` Radio observatory hero
+- `lighting-series` Pendant lighting collection
+- `design-fellowship` Arts fellowship announcement
+- `mountain-residence` Boutique lodge booking hero
+- `concert-bill` Classical concert programme
+- `stone-archive` Museum object record
+- `dispatch-byline` Executive interview feature
+- `monastic-stay` Heritage hotel amenities
+- `edition-preview` Fine writing product showcase
+- `field-series` Photography contact sheet
+- `library-locator` Public library branch finder
+- `planning-notices` Planning applications directory
+- `municipal-services` Civic services directory
+- `exhibition-admission` Museum admission calculator
+- `grant-calendar` Foundation grant calendar
+- `gallery-map` Interactive gallery floor plan
+- `panel-speakers` Conference speaker lineup
+- `reading-room` Research article reading view
+- `members-pass` Cultural membership pass
+- `journal-digest` Editorial newsletter signup
+- `delivery-plan` Interactive project Gantt chart
+- `request-triage` Support request inbox
+- `desk-availability` Office desk availability map
+- `reporting-lines` Organisation chart explorer
+- `consulting-proposal` Service proposal builder
+- `solar-monitor` Solar production dashboard
+- `traffic-matrix` Visitor traffic heatmap
+- `shuttle-stops` Campus shuttle route
+- `quality-sampling` Production quality histogram
+- `parcel-size` Packaging size guide
+- `room-reservations` Meeting room availability
+- `starter-path` Employee onboarding plan
+- `records-room` Project document library
+- `candidate-funnel` Hiring pipeline funnel
+- `shift-ledger` Weekly timesheet review
+- `data-stream` Data platform hero
+- `latency-traces` Service latency chart
+- `cargo-manifest` Cargo manifest review
+- `cost-waterfall` Operating cost waterfall chart
+- `service-coverage` Global service coverage map
+- `atelier-hero` Architecture studio hero
+- `counsel-practice` Law firm practice areas
+- `terrain-journal` Landscape editorial feature
+- `viaduct-study` Bridge engineering case study
+- `strategy-phases` Consulting engagement process
+- `studio-works` Architecture project carousel
+- `founder-letter` Managing partner letter
+- `partner-marks` Monochrome client logos
+- `review-cover` Annual report cover
+- `practice-vacancies` Architecture careers board
+- `world-offices` Global office directory
+- `monograph` Art book launch
+- `press-bulletins` Corporate newsroom
+- `foundry-footer` Design firm contact footer
+- `patron-testimony` Client testimonial spread
+- `museum-programme` Museum exhibition programme
+- `brief-inquiry` Consultancy project inquiry
+- `commercial-listing` Commercial property leasing
+- `principal-directory` Leadership team directory
+- `heritage-years` Brand heritage timeline
+- `investor-results` Investor results chart
+- `infrastructure-hero` Cloud infrastructure hero
+- `seat-proposal` Enterprise pricing calculator
+- `service-history` Service uptime history
+- `support-matrix` Enterprise support comparison
+- `renewable-mix` Energy mix report
+- `freight-milestones` Shipment tracking timeline
+- `endpoint-guide` API documentation example
+- `efficiency-case` Operations ROI case study
+- `budget-breakdown` Department budget breakdown
+- `survey-banner` Research institute hero
+- `vendor-review` Vendor evaluation scorecard
+- `public-downloads` Open data download centre
+- `instrument-specs` Industrial product specifications
+- `rollout-tour` SaaS onboarding walkthrough
+- `firm-navigation` Corporate navigation header
+- `audit-register` Workspace audit log
+- `board-agenda` Board meeting agenda
+- `capacity-planner` Resource planning forecast
+- `release-notebook` Enterprise product changelog
+
 ## graphics
 
 ### Stickers
@@ -1250,6 +1379,29 @@ Search by name or group. Use the collection heading as the CLI --kind value or M
 - `compass-rose-svg` Expedition compass rose SVG
 - `sprout-sign-svg` Sprout arch SVG
 
+### Professional
+
+- `modern-pavilion-svg` Modernist pavilion SVG
+- `interlock-monogram-svg` Interlocking arch mark SVG
+- `ginkgo-study-svg` Ginkgo botanical study SVG
+- `clearing-house-svg` Classical bank facade SVG
+- `meridian-seal-svg` Meridian globe seal SVG
+- `cantilever-chair-svg` Cantilever chair drawing SVG
+- `stepped-tower-svg` Stepped office tower SVG
+- `folded-ribbon-svg` Folded ribbon symbol SVG
+- `ridgeline-etching-svg` Mountain ridge engraving SVG
+- `circuit-die-svg` Processor schematic SVG
+- `press-folio-svg` Open book engraving SVG
+- `transit-knot-svg` Transit interchange mark SVG
+- `survey-compass-svg` Survey compass rose SVG
+- `nib-engraving-svg` Fountain pen nib SVG
+- `freight-crane-svg` Container terminal crane SVG
+- `growth-ledger-svg` Financial ledger illustration SVG
+- `arcade-elevation-svg` Stone arcade elevation SVG
+- `nautilus-plate-svg` Nautilus scientific plate SVG
+- `guilloche-crest-svg` Guilloche rosette SVG
+- `cable-stay-svg` Cable stayed bridge SVG
+
 ## backgrounds
 
 ### WebGL
@@ -1332,3 +1484,26 @@ Search by name or group. Use the collection heading as the CLI --kind value or M
 - `lantern-river` Lanterns on a river
 - `night-highway` Night highway
 - `ink-snow` Ink and snow windows
+
+### Professional
+
+- `silk-crest` Midnight silk waves
+- `cyanotype-grid` Cyanotype drafting grid
+- `gallery-shadows` Gallery window shadows
+- `titanium-fold` Brushed titanium fold
+- `survey-relief` Topographic relief
+- `sapphire-lens` Sapphire light refraction
+- `coastal-haze` Coastal mist layers
+- `trading-bands` Trading floor light trails
+- `copper-halo` Copper eclipse glow
+- `garden-light` Olive branch shadows
+- `signal-halftone` Halftone ridge
+- `glass-tower` Glass tower reflections
+- `embossed-paper` Embossed paper arcs
+- `orbital-network` Orbital network
+- `quiet-sandstone` Sandstone strata
+- `studio-sweep` Studio light sweep
+- `vaulted-corridor` Vaulted corridor
+- `polar-satin` Polar satin gradient
+- `punched-screen` Perforated metal screen
+- `paper-sails` Translucent paper sails
